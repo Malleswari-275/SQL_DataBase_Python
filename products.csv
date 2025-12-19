@@ -1,0 +1,5 @@
+ProductID,Name,Category,Price,Stock
+P101,Laptop,Electronics,1200.00,50
+P102,T-Shirt,Apparel,25.50,200
+P103,Coffee Maker,Home Goods,75.00,10
+P104,Headphones,Electronics,150.00,0
